@@ -1,0 +1,26 @@
+# enable anonymous logins
+anonymous_enable=NO
+
+# enable local users to connect
+local_enable=YES
+
+# enable writing to ftp directories
+write_enable=YES
+
+# enable temporarily placing users in their home directory after authentication
+chroot_local_user=YES
+
+# pasv start/end ports
+pasv_min_port=30000
+pasv_max_port=30010
+
+# enable logging of transfers: uploads/downloads
+xferlog_enable=YES
+
+# enable verbose logging
+log_ftp_protocol=NO
+
+## START: Settings you should never have to change #####
+seccomp_sandbox=NO
+local_root=/var/ftp/
+## END ##
